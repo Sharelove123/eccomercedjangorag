@@ -273,4 +273,5 @@ This project is created as an assignment for Vikashan Technologies.
 Built with ❤️ using Django, LangChain, Google Gemini, and ChromaDB
 #   e c c o m e r c e d j a n g o r a g  
  #   e c c o m e r c e d j a n g o r a g  
+ #   e c c o m e r c e d j a n g o r a g  
  
