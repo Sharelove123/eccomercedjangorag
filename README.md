@@ -139,7 +139,7 @@ Content-Type: application/json
 
 {
     "question": "What is the document about?",
-    "top_k": 3  // Optional, default: 3
+    "top_k": 3
 }
 ```
 
@@ -183,8 +183,8 @@ curl -X POST http://localhost:8000/api/query/ \
 
 ### Why Google Gemini?
 - Free tier available for development
-- High-quality embeddings (embedding-001 model)
-- Fast inference with gemini-1.5-flash
+- High-quality embeddings
+- Fast inference with Gemini 2.5 Flash
 - Good performance on Q&A tasks
 
 ### RAG Pipeline Design
@@ -271,7 +271,3 @@ This project is created as an assignment for Vikashan Technologies.
 ---
 
 Built with ❤️ using Django, LangChain, Google Gemini, and ChromaDB
-#   e c c o m e r c e d j a n g o r a g  
- #   e c c o m e r c e d j a n g o r a g  
- #   e c c o m e r c e d j a n g o r a g  
- 
