@@ -1,0 +1,80 @@
+# E-Commerce Product Recommendation System
+
+## Overview
+This document describes our e-commerce platform's product recommendation system. Our AI-driven recommendation engine helps customers discover products they'll love based on their browsing history, purchase patterns, and preferences.
+
+## Key Features
+
+### 1. Personalized Recommendations
+Our system analyzes user behavior patterns to provide tailored product suggestions. The recommendation engine considers:
+- Previous purchases and browsing history
+- Items added to wishlist or cart
+- Product ratings and reviews given by the user
+- Similar customer preferences and purchase patterns
+
+### 2. Collaborative Filtering
+We use collaborative filtering algorithms to identify patterns across users with similar preferences. This approach helps discover products that customers with similar tastes have enjoyed.
+
+### 3. Content-Based Filtering
+Products are also recommended based on their attributes:
+- Category and subcategory matching
+- Brand preferences
+- Price range alignment
+- Feature similarity scoring
+
+### 4. Real-Time Updates
+The recommendation system updates in real-time as users interact with the platform. New purchases and browsing activity immediately influence future recommendations.
+
+## Technical Implementation
+
+### Vector Embeddings
+Product descriptions and user preferences are converted into high-dimensional vector embeddings. These embeddings enable semantic similarity searches to find products that match user interests.
+
+### RAG Pipeline
+Our Retrieval Augmented Generation (RAG) pipeline combines:
+1. **Document Retrieval**: Semantic search across product catalog
+2. **Context Building**: Relevant product information aggregation
+3. **Response Generation**: AI-generated personalized recommendations
+
+### Database Architecture
+- **Product Database**: PostgreSQL for structured product data
+- **Vector Store**: ChromaDB for semantic embeddings
+- **Cache Layer**: Redis for frequently accessed recommendations
+
+## API Endpoints
+
+### Get Recommendations
+```
+POST /api/recommendations/
+Content-Type: application/json
+
+{
+    "user_id": "12345",
+    "category": "electronics",
+    "limit": 10
+}
+```
+
+### Update Preferences
+```
+POST /api/preferences/
+Content-Type: application/json
+
+{
+    "user_id": "12345",
+    "liked_products": ["prod-001", "prod-003"],
+    "disliked_products": ["prod-002"]
+}
+```
+
+## Performance Metrics
+- Average response time: < 100ms
+- Recommendation accuracy: 85%
+- User engagement increase: 40%
+- Conversion rate improvement: 25%
+
+## Future Enhancements
+- Multi-modal recommendations (images + text)
+- Voice-based product discovery
+- Augmented reality product preview
+- Social shopping features
